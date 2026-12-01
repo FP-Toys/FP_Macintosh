@@ -1,0 +1,8 @@
+_build/
+log.txt
+workdir/rom.bin
+workdir/*.img
+workdir/*.dsk
+workdir/*.image
+.DS_Store
+disks/

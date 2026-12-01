@@ -1,0 +1,15 @@
+--- a/src/main.c	2026-12-01 21:21:57
++++ b/src/main.c	2026-12-01 21:21:57
+@@ -273,6 +273,12 @@
+                 /* FIXME: Add a queue */
+         }
+         kbd_pending_evt = scancode | (down ? 0 : 0x80);
++}
++
++/* Non-zero while the Mac hasn't taken the last key event yet */
++int     umac_kbd_busy(void)
++{
++        return kbd_pending_evt >= 0;
+ }
+ 
+ // VIA IRQ output hook:
